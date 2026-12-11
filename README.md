@@ -2,7 +2,7 @@
   <strong>🇬🇧 English</strong> • <a href="README.fa.md"><strong>🇮🇷 فارسی (Persian)</strong></a>
 </p>
 
-# Rubika Plus for Android (`v1.0.1`)
+# Rubika Plus for Android (`v1.0.2`)
 
 100% Native **Kotlin + Jetpack Compose (Material 3)** Android client powered by a zero-telemetry **Rust JNI core** (`rubika_plus_core`) — zero WebView, universal multi-ABI (`arm64-v8a`, `armeabi-v7a`, `x86_64`).
 
@@ -30,7 +30,7 @@ Looking for the **Desktop** version (Linux / Windows)? See the separate **rubika
 
 ## What Makes Rubika Plus Different from Official Rubika?
 
-| Feature | Rubika Plus (`v1.0.1`) | Official Rubika |
+| Feature | Rubika Plus (`v1.0.2`) | Official Rubika |
 | :--- | :---: | :---: |
 | **Built-in Telemetry & Ad Firewall** (blocks `fetch.adivery.com`, `www.googletagmanager.com`, `seenChats` (in Ghost Mode)) | ✅ Local Rust allow-list firewall + live counter | ❌ Sends analytics, crash reports & ad telemetry |
 | **Ghost Mode** (read without sending read receipts or typing) | ✅ One-tap toggle | ❌ Not available |
